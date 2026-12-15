@@ -15,7 +15,7 @@ ul {
 .main_page {
     margin: 0;
     font-family: var(--font-family-base);
-    background-image: url("/Image/main_bcg.png");
+    background-image: url("../../Image/main_bcg.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -25,7 +25,7 @@ ul {
     font-family: var(--font-family-base);
     background:
     linear-gradient(rgba(0, 0, 0, 0.40), rgba(0, 0, 0, 0.40)), 
-        url("/Image/team_bcg.png");
+        url("../../Image/team_bcg.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -33,7 +33,7 @@ ul {
 .tournament {
     margin: 0;
     font-family: var(--font-family-base);
-    background-image: url("/Image/main_bcg.png");
+    background-image: url("../../Image/main_bcg.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -41,7 +41,7 @@ ul {
 .video_page {
     margin: 0;
     font-family: var(--font-family-base);
-    background-image: url("/Image/video_bcg.png");
+    background-image: url("../../Image/video_bcg.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -49,7 +49,7 @@ ul {
 .live_page{
     margin: 0;
     font-family: var(--font-family-base);
-    background-image: url("/Image/live_bcg.png");
+    background-image: url("../../Image/live_bcg.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -87,9 +87,9 @@ ul {
     content: "";
 }
 
-.icon_live::before       { background-image: url('/Image/streaming.png'); }
-.icon_tournament::before { background-image: url('/Image/trophy.png'); }
-.icon_video::before      { background-image: url('/Image/medal.png'); }
+.icon_live::before       { background-image: url('../../Image/streaming.png'); }
+.icon_tournament::before { background-image: url('../../Image/trophy.png'); }
+.icon_video::before      { background-image: url('../../Image/medal.png'); }
 
 .live_button:hover {
     transform: scale(1.05);
@@ -289,7 +289,7 @@ a {
 }
 @media (max-width: 1560px) {
     body {
-        background-image: url("/Image/main_bcg.png");
+        background-image: url("../../Image/main_bcg.png");
         background-position: center;
         background-size: 100% 100%;
     }
@@ -453,7 +453,7 @@ a {
     display: inline-block;
     width: 61px;
     height: 69px;
-    background-image: url('/Image/t1.png');
+    background-image: url('../../Image/t1.png');
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -485,7 +485,7 @@ a {
     display: inline-block;
     width: 40px;
     height: 40px;
-    background-image: url('/Image/korea.png');
+    background-image: url('../../Image/korea.png');
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
